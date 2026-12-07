@@ -1,0 +1,469 @@
+{
+  "run": {
+    "timestamp_utc": "2026-12-07T12:45:40.666228+00:00",
+    "python": "3.11.9",
+    "seed": 42,
+    "root": "."
+  },
+  "files": [
+    {
+      "version": "V1",
+      "key": "comments_csv",
+      "name": "arabic-reddit-comments.csv.txt",
+      "format": "csv",
+      "rows": 33924,
+      "columns": 10,
+      "bytes": 11449946,
+      "encoding": "utf-8",
+      "sha256": "7a5d177212fab78a6ad1191f4c5c21b6ad08443bb6fe3fb8fbc4c8258a6f2450"
+    },
+    {
+      "version": "V1",
+      "key": "threads_csv",
+      "name": "threads-e57428d8.csv.txt",
+      "format": "csv",
+      "rows": 763,
+      "columns": 10,
+      "bytes": 145774,
+      "encoding": "utf-8",
+      "sha256": "8529944a1d63bf3bfd38ec21d2e61199bb2a133c7cefc6ad808c2df3c8971367"
+    },
+    {
+      "version": "V1",
+      "key": "threads_jsonl",
+      "name": "arabic-reddit-threads.jsonl.txt",
+      "format": "jsonl",
+      "rows": 763,
+      "columns": null,
+      "bytes": 16434836,
+      "encoding": "utf-8",
+      "sha256": "9503744fe3c70c8e57ed766e4535079556983e7b1b949fbd084d5b689731fe45"
+    },
+    {
+      "version": "V2",
+      "key": "comments_csv",
+      "name": "arabic-reddit-comments-v2.csv.txt",
+      "format": "csv",
+      "rows": 31414,
+      "columns": 14,
+      "bytes": 10944373,
+      "encoding": "utf-8",
+      "sha256": "7fc9699550936a16c3ad4cdcab86686e9e038180a0b8c7bb0421b9dca00dc67b"
+    },
+    {
+      "version": "V2",
+      "key": "threads_csv",
+      "name": "arabic-reddit-threads-v2.csv.txt",
+      "format": "csv",
+      "rows": 871,
+      "columns": 21,
+      "bytes": 200196,
+      "encoding": "utf-8",
+      "sha256": "9115ccb90c7d928b7453cdb726ef82e90f56d52578cfa905da272199aee17802"
+    },
+    {
+      "version": "V2",
+      "key": "threads_jsonl",
+      "name": "arabic-reddit-threads-v2.jsonl.txt",
+      "format": "jsonl",
+      "rows": 871,
+      "columns": null,
+      "bytes": 17084637,
+      "encoding": "utf-8",
+      "sha256": "8f9d48ccd9d23674d7b9c479f0ece8632ab5b7dc6b22ba31e359ecb385c01299"
+    },
+    {
+      "version": "V2",
+      "key": "annotation_sheet",
+      "name": "annotation_sheet-de5c1448.csv.txt",
+      "format": "csv",
+      "rows": 400,
+      "columns": 68,
+      "bytes": 1569999,
+      "encoding": "utf-8",
+      "sha256": "a197ea383603105d436dd713b83d032a640c2313575486871936fcf01c8d1228"
+    }
+  ],
+  "versions": {
+    "V1": {
+      "threads_rows": 763,
+      "threads_unique": 763,
+      "comments_rows": 33924,
+      "comments_unique": 33924,
+      "comment_threads": 761,
+      "top_level": 12986,
+      "replies": 20938,
+      "distinct_authors": 11145,
+      "words_comments": null,
+      "mean_comments_per_thread": 44.58,
+      "median_comments_per_thread": 36.0,
+      "max_comments_per_thread": 199,
+      "threads_without_comments": [
+        "1wyx8bf",
+        "1xiiq7r"
+      ],
+      "comments_with_unknown_thread": 0,
+      "depth_distribution": {
+        "0": 12986,
+        "1": 8007,
+        "2": 4635,
+        "3": 2801,
+        "4": 1737,
+        "5": 1145,
+        "6": 802,
+        "7": 546,
+        "8": 362,
+        "9": 249,
+        "10": 178,
+        "11": 118,
+        "12": 79,
+        "13": 65,
+        "14": 45,
+        "15": 37,
+        "16": 29,
+        "17": 25,
+        "18": 17,
+        "19": 11,
+        "20": 9,
+        "21": 7,
+        "22": 7,
+        "23": 6,
+        "24": 6,
+        "25": 5,
+        "26": 4,
+        "27": 2,
+        "28": 1,
+        "29": 2,
+        "30": 1
+      },
+      "max_depth": 30
+    },
+    "V2": {
+      "threads_rows": 871,
+      "threads_unique": 871,
+      "comments_rows": 31414,
+      "comments_unique": 31414,
+      "comment_threads": 871,
+      "top_level": 12263,
+      "replies": 19151,
+      "distinct_authors": 11683,
+      "words_comments": 939719,
+      "mean_comments_per_thread": 36.07,
+      "median_comments_per_thread": 24.0,
+      "max_comments_per_thread": 652,
+      "threads_without_comments": [],
+      "comments_with_unknown_thread": 0,
+      "depth_distribution": {
+        "0": 12263,
+        "1": 7632,
+        "2": 4302,
+        "3": 2508,
+        "4": 1540,
+        "5": 988,
+        "6": 657,
+        "7": 459,
+        "8": 304,
+        "9": 201,
+        "10": 134,
+        "11": 97,
+        "12": 66,
+        "13": 52,
+        "14": 41,
+        "15": 33,
+        "16": 27,
+        "17": 25,
+        "18": 18,
+        "19": 14,
+        "20": 12,
+        "21": 7,
+        "22": 7,
+        "23": 6,
+        "24": 6,
+        "25": 5,
+        "26": 4,
+        "27": 2,
+        "28": 1,
+        "29": 2,
+        "30": 1
+      },
+      "max_depth": 30
+    }
+  },
+  "relationships": {
+    "shared_threads": 401,
+    "only_in_v1": 362,
+    "only_in_v2": 470,
+    "v1_is_subset_of_v2": false,
+    "v2_is_superset": true,
+    "shared_comment_ids": 16199,
+    "shared_thread_title_conflicts": 0,
+    "shared_comment_body_conflicts": 7,
+    "shared_comment_body_conflict_ids": [
+      "19sddf7nnnsp1",
+      "19thdgfsqbbmt",
+      "19thtr4jj5uox",
+      "fw939ls",
+      "hrha36f",
+      "keu4jkj",
+      "nuxrtfo"
+    ],
+    "shared_comment_parent_conflicts": 0,
+    "shared_comment_depth_conflicts": 0,
+    "v1_comments_in_shared_threads": 16199,
+    "v2_comments_in_shared_threads": 17241
+  },
+  "verification": {
+    "V1": {
+      "threads": {
+        "documented": 763,
+        "computed": 763,
+        "match": true
+      },
+      "comments": {
+        "documented": 33924,
+        "computed": 33924,
+        "match": true
+      },
+      "top_level": {
+        "documented": 12986,
+        "computed": 12986,
+        "match": true
+      },
+      "replies": {
+        "documented": 20938,
+        "computed": 20938,
+        "match": true
+      },
+      "commenters": {
+        "documented": 11145,
+        "computed": 11145,
+        "match": true
+      }
+    },
+    "V2": {
+      "threads": {
+        "documented": 871,
+        "computed": 871,
+        "match": true
+      },
+      "comments": {
+        "documented": 31414,
+        "computed": 31414,
+        "match": true
+      },
+      "top_level": {
+        "documented": 12263,
+        "computed": 12263,
+        "match": true
+      },
+      "replies": {
+        "documented": 19151,
+        "computed": 19151,
+        "match": true
+      },
+      "commenters": {
+        "documented": 11683,
+        "computed": 11683,
+        "match": true
+      }
+    },
+    "annotation_sheet": {
+      "threads": {
+        "documented": 400,
+        "computed": 400,
+        "match": true
+      }
+    }
+  },
+  "quality": {
+    "total_issues": 12,
+    "by_severity": {
+      "low": 4,
+      "info": 4,
+      "medium": 2,
+      "high": 2
+    },
+    "quarantine_total": 0
+  },
+  "tree": {
+    "V1": {
+      "n_threads": 763,
+      "n_threads_with_comments": 761,
+      "n_comments": 33924,
+      "n_roots": 12986,
+      "n_replies": 20938,
+      "n_missing_parent": 278,
+      "n_orphan_threads": 125,
+      "n_wrong_thread_ref": 0,
+      "n_invalid_prefix": 0,
+      "n_self_parent": 0,
+      "n_cycles": 0,
+      "n_depth_mismatch": 0,
+      "n_depth_unverifiable": 417,
+      "n_unreachable": 417,
+      "n_unreachable_threads": 125,
+      "n_root_not_depth0": 0,
+      "n_depth0_not_root": 0,
+      "n_threads_without_root": 0,
+      "max_depth": 30,
+      "depth_distribution": {
+        "0": 12986,
+        "1": 8007,
+        "2": 4635,
+        "3": 2801,
+        "4": 1737,
+        "5": 1145,
+        "6": 802,
+        "7": 546,
+        "8": 362,
+        "9": 249,
+        "10": 178,
+        "11": 118,
+        "12": 79,
+        "13": 65,
+        "14": 45,
+        "15": 37,
+        "16": 29,
+        "17": 25,
+        "18": 17,
+        "19": 11,
+        "20": 9,
+        "21": 7,
+        "22": 7,
+        "23": 6,
+        "24": 6,
+        "25": 5,
+        "26": 4,
+        "27": 2,
+        "28": 1,
+        "29": 2,
+        "30": 1
+      }
+    },
+    "V2": {
+      "n_threads": 871,
+      "n_threads_with_comments": 871,
+      "n_comments": 31414,
+      "n_roots": 12263,
+      "n_replies": 19151,
+      "n_missing_parent": 412,
+      "n_orphan_threads": 128,
+      "n_wrong_thread_ref": 0,
+      "n_invalid_prefix": 0,
+      "n_self_parent": 0,
+      "n_cycles": 0,
+      "n_depth_mismatch": 0,
+      "n_depth_unverifiable": 598,
+      "n_unreachable": 598,
+      "n_unreachable_threads": 128,
+      "n_root_not_depth0": 0,
+      "n_depth0_not_root": 0,
+      "n_threads_without_root": 0,
+      "max_depth": 30,
+      "depth_distribution": {
+        "0": 12263,
+        "1": 7632,
+        "2": 4302,
+        "3": 2508,
+        "4": 1540,
+        "5": 988,
+        "6": 657,
+        "7": 459,
+        "8": 304,
+        "9": 201,
+        "10": 134,
+        "11": 97,
+        "12": 66,
+        "13": 52,
+        "14": 41,
+        "15": 33,
+        "16": 27,
+        "17": 25,
+        "18": 18,
+        "19": 14,
+        "20": 12,
+        "21": 7,
+        "22": 7,
+        "23": 6,
+        "24": 6,
+        "25": 5,
+        "26": 4,
+        "27": 2,
+        "28": 1,
+        "29": 2,
+        "30": 1
+      }
+    }
+  },
+  "annotation": {
+    "rows": 400,
+    "unique_thread_ids": 400,
+    "labeled_threads": 0,
+    "label_coverage": {
+      "labeled_threads": 0,
+      "total_threads": 400,
+      "unit_slots_filled": 0,
+      "unit_slots_per_thread_max": 6,
+      "unit_slot_fill": {},
+      "type_counts": {},
+      "stance_counts": {},
+      "irony_counts": {},
+      "dialect_counts": {},
+      "key_point_nonempty": 0,
+      "annotator_id_nonempty": 0,
+      "minutes_spent_nonempty": 0
+    },
+    "excerpt": {
+      "refs_total": 4578,
+      "refs_missing": 0,
+      "refs_wrong_thread": 0,
+      "refs_depth_mismatch": 0,
+      "refs_maxdepth_differs": 256,
+      "issues": [
+        {
+          "id": "excerpt_maxdepth_differs",
+          "count": 256,
+          "detail": "Max depth in excerpt differs from full-thread max_depth (excerpt is top-12 only; informational)."
+        }
+      ]
+    },
+    "agreement": {
+      "computable": false,
+      "reason": "No labels are present in the single annotation sheet. The guide requires two independent annotator copies to compute Krippendorff's alpha; only one empty template exists."
+    },
+    "structural_issues": [],
+    "cross_field_mismatches": {}
+  },
+  "ml_readiness": {
+    "corpus_integrity": "READY WITH WARNINGS",
+    "supervised_ml": "NOT READY",
+    "reasons": [
+      "Annotation sheet has 0/400 labeled threads; all unit, stance, irony, dialect and key-point columns are empty.",
+      "Only one empty annotation template exists; the guide requires two independent annotator copies before agreement can be computed.",
+      "Splits provided are thread-level and usable for annotation sampling or self-supervised work, not for supervised claim/relation/stance training.",
+      "V1 and V2 share 401 threads and 16199 comment IDs; versions must not be merged without deduplication."
+    ]
+  },
+  "clean": {
+    "V1": {
+      "clean_comments": 33924,
+      "clean_threads": 763,
+      "quarantined_comments": 0,
+      "quarantined_threads": 0,
+      "quarantine_rows": 0,
+      "comments_with_missing_parent": 278,
+      "unreachable_comments": 417,
+      "depth_unverifiable": 417
+    },
+    "V2": {
+      "clean_comments": 31414,
+      "clean_threads": 871,
+      "quarantined_comments": 0,
+      "quarantined_threads": 0,
+      "quarantine_rows": 0,
+      "comments_with_missing_parent": 412,
+      "unreachable_comments": 598,
+      "depth_unverifiable": 598
+    }
+  }
+}
