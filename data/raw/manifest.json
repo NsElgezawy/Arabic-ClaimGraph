@@ -1,0 +1,74 @@
+{
+  "files": [
+    {
+      "version": "V1",
+      "key": "comments_csv",
+      "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V1\\arabic-reddit-comments.csv.txt",
+      "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V1\\arabic-reddit-comments.csv",
+      "original_sha256": "7a5d177212fab78a6ad1191f4c5c21b6ad08443bb6fe3fb8fbc4c8258a6f2450",
+      "copy_sha256": "7a5d177212fab78a6ad1191f4c5c21b6ad08443bb6fe3fb8fbc4c8258a6f2450",
+      "bytes": 11449946,
+      "verified": true
+    },
+    {
+      "version": "V1",
+      "key": "threads_csv",
+      "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V1\\threads-e57428d8.csv.txt",
+      "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V1\\threads.csv",
+      "original_sha256": "8529944a1d63bf3bfd38ec21d2e61199bb2a133c7cefc6ad808c2df3c8971367",
+      "copy_sha256": "8529944a1d63bf3bfd38ec21d2e61199bb2a133c7cefc6ad808c2df3c8971367",
+      "bytes": 145774,
+      "verified": true
+    },
+    {
+      "version": "V1",
+      "key": "threads_jsonl",
+      "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V1\\arabic-reddit-threads.jsonl.txt",
+      "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V1\\arabic-reddit-threads.jsonl",
+      "original_sha256": "9503744fe3c70c8e57ed766e4535079556983e7b1b949fbd084d5b689731fe45",
+      "copy_sha256": "9503744fe3c70c8e57ed766e4535079556983e7b1b949fbd084d5b689731fe45",
+      "bytes": 16434836,
+      "verified": true
+    },
+    {
+      "version": "V2",
+      "key": "comments_csv",
+      "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\arabic-reddit-comments-v2.csv.txt",
+      "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V2\\arabic-reddit-comments-v2.csv",
+      "original_sha256": "7fc9699550936a16c3ad4cdcab86686e9e038180a0b8c7bb0421b9dca00dc67b",
+      "copy_sha256": "7fc9699550936a16c3ad4cdcab86686e9e038180a0b8c7bb0421b9dca00dc67b",
+      "bytes": 10944373,
+      "verified": true
+    },
+    {
+      "version": "V2",
+      "key": "threads_csv",
+      "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\arabic-reddit-threads-v2.csv.txt",
+      "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V2\\arabic-reddit-threads-v2.csv",
+      "original_sha256": "9115ccb90c7d928b7453cdb726ef82e90f56d52578cfa905da272199aee17802",
+      "copy_sha256": "9115ccb90c7d928b7453cdb726ef82e90f56d52578cfa905da272199aee17802",
+      "bytes": 200196,
+      "verified": true
+    },
+    {
+      "version": "V2",
+      "key": "threads_jsonl",
+      "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\arabic-reddit-threads-v2.jsonl.txt",
+      "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V2\\arabic-reddit-threads-v2.jsonl",
+      "original_sha256": "8f9d48ccd9d23674d7b9c479f0ece8632ab5b7dc6b22ba31e359ecb385c01299",
+      "copy_sha256": "8f9d48ccd9d23674d7b9c479f0ece8632ab5b7dc6b22ba31e359ecb385c01299",
+      "bytes": 17084637,
+      "verified": true
+    },
+    {
+      "version": "V2",
+      "key": "annotation_sheet",
+      "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\annotation_sheet-de5c1448.csv.txt",
+      "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V2\\annotation_sheet.csv",
+      "original_sha256": "a197ea383603105d436dd713b83d032a640c2313575486871936fcf01c8d1228",
+      "copy_sha256": "a197ea383603105d436dd713b83d032a640c2313575486871936fcf01c8d1228",
+      "bytes": 1569999,
+      "verified": true
+    }
+  ]
+}

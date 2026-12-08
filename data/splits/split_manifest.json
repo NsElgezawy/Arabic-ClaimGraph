@@ -1,0 +1,386 @@
+{
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "level": "thread",
+  "label_distribution": {
+    "per_split": {
+      "train": {
+        "threads": 264,
+        "labeled_threads": 0,
+        "unit_type_counts": {},
+        "total_units": 0
+      },
+      "validation": {
+        "threads": 66,
+        "labeled_threads": 0,
+        "unit_type_counts": {},
+        "total_units": 0
+      },
+      "test": {
+        "threads": 70,
+        "labeled_threads": 0,
+        "unit_type_counts": {},
+        "total_units": 0
+      }
+    },
+    "labels_available": false,
+    "note": "All unit/label columns are empty in annotation_sheet.csv, so no label distribution can be reported and no supervised split is valid."
+  },
+  "distributions": {
+    "V1": {
+      "train": {
+        "threads": 523,
+        "comments": 23426,
+        "years": {
+          "2018": 8,
+          "2019": 5,
+          "2020": 6,
+          "2021": 5,
+          "2022": 6,
+          "2023": 32,
+          "2024": 64,
+          "2025": 91,
+          "2026": 306
+        },
+        "subreddits": {
+          "Egypt": 139,
+          "saudiarabia": 103,
+          "jordan": 96,
+          "Iraq": 33,
+          "Syria": 28,
+          "Sudan": 23,
+          "Libya": 23,
+          "arabic": 17,
+          "algeria": 10,
+          "Tunisia": 10,
+          "Yemen": 8,
+          "arabs": 7,
+          "learn_arabic": 7,
+          "lebanon": 6,
+          "Kuwait": 4,
+          "Bahrain": 3,
+          "Morocco": 3,
+          "UAE": 1,
+          "AskMiddleEast": 1,
+          "qatar": 1
+        },
+        "thread_script": {
+          "arabic": 491,
+          "mixed": 32
+        },
+        "dialect_proxy": {
+          "n/a": 523
+        },
+        "code_switching": {}
+      },
+      "validation": {
+        "threads": 118,
+        "comments": 5593,
+        "years": {
+          "2018": 1,
+          "2019": 2,
+          "2020": 1,
+          "2021": 2,
+          "2022": 4,
+          "2023": 7,
+          "2024": 14,
+          "2025": 21,
+          "2026": 66
+        },
+        "subreddits": {
+          "Egypt": 30,
+          "saudiarabia": 25,
+          "jordan": 23,
+          "Syria": 6,
+          "Iraq": 6,
+          "Sudan": 6,
+          "Libya": 6,
+          "arabic": 4,
+          "learn_arabic": 3,
+          "algeria": 2,
+          "Tunisia": 2,
+          "lebanon": 1,
+          "Kuwait": 1,
+          "Yemen": 1,
+          "arabs": 1,
+          "Bahrain": 1
+        },
+        "thread_script": {
+          "arabic": 110,
+          "mixed": 8
+        },
+        "dialect_proxy": {
+          "n/a": 118
+        },
+        "code_switching": {}
+      },
+      "test": {
+        "threads": 122,
+        "comments": 4905,
+        "years": {
+          "2018": 1,
+          "2019": 3,
+          "2020": 2,
+          "2021": 3,
+          "2022": 5,
+          "2023": 6,
+          "2024": 15,
+          "2025": 20,
+          "2026": 67
+        },
+        "subreddits": {
+          "Egypt": 31,
+          "saudiarabia": 22,
+          "jordan": 21,
+          "Iraq": 6,
+          "Sudan": 6,
+          "Syria": 6,
+          "Libya": 6,
+          "arabs": 4,
+          "arabic": 4,
+          "learn_arabic": 4,
+          "lebanon": 2,
+          "Tunisia": 2,
+          "algeria": 2,
+          "Kuwait": 2,
+          "Morocco": 2,
+          "Yemen": 1,
+          "Bahrain": 1
+        },
+        "thread_script": {
+          "arabic": 113,
+          "mixed": 9
+        },
+        "dialect_proxy": {
+          "n/a": 122
+        },
+        "code_switching": {}
+      },
+      "total": {
+        "threads": 763,
+        "comments": 33924
+      }
+    },
+    "V2": {
+      "train": {
+        "threads": 598,
+        "comments": 21377,
+        "years": {
+          "2018": 11,
+          "2019": 23,
+          "2020": 12,
+          "2021": 27,
+          "2022": 66,
+          "2023": 101,
+          "2024": 124,
+          "2025": 98,
+          "2026": 136
+        },
+        "subreddits": {
+          "saudiarabia": 102,
+          "jordan": 88,
+          "Egypt": 73,
+          "Iraq": 50,
+          "Syria": 42,
+          "Libya": 36,
+          "arabs": 31,
+          "learn_arabic": 29,
+          "Sudan": 26,
+          "Tunisia": 26,
+          "Kuwait": 17,
+          "algeria": 17,
+          "Yemen": 15,
+          "Morocco": 13,
+          "lebanon": 12,
+          "arabic": 10,
+          "Bahrain": 7,
+          "qatar": 2,
+          "AskMiddleEast": 1,
+          "UAE": 1
+        },
+        "thread_script": {
+          "arabic": 516,
+          "mixed": 82
+        },
+        "dialect_proxy": {
+          "MSA": 298,
+          "EGY": 290,
+          "LEV": 7,
+          "NONE": 2,
+          "GLF": 1
+        },
+        "code_switching": {
+          "False": 516,
+          "True": 82
+        }
+      },
+      "validation": {
+        "threads": 139,
+        "comments": 5089,
+        "years": {
+          "2018": 1,
+          "2019": 3,
+          "2020": 4,
+          "2021": 6,
+          "2022": 14,
+          "2023": 25,
+          "2024": 29,
+          "2025": 24,
+          "2026": 33
+        },
+        "subreddits": {
+          "saudiarabia": 22,
+          "jordan": 20,
+          "Egypt": 16,
+          "Iraq": 12,
+          "Libya": 11,
+          "Syria": 9,
+          "arabs": 8,
+          "learn_arabic": 7,
+          "Tunisia": 7,
+          "Sudan": 6,
+          "Morocco": 4,
+          "algeria": 4,
+          "Kuwait": 3,
+          "Yemen": 3,
+          "arabic": 3,
+          "Bahrain": 2,
+          "lebanon": 2
+        },
+        "thread_script": {
+          "arabic": 121,
+          "mixed": 18
+        },
+        "dialect_proxy": {
+          "MSA": 72,
+          "EGY": 67
+        },
+        "code_switching": {
+          "False": 121,
+          "True": 18
+        }
+      },
+      "test": {
+        "threads": 134,
+        "comments": 4948,
+        "years": {
+          "2018": 3,
+          "2019": 5,
+          "2020": 5,
+          "2021": 4,
+          "2022": 14,
+          "2023": 24,
+          "2024": 27,
+          "2025": 21,
+          "2026": 31
+        },
+        "subreddits": {
+          "saudiarabia": 22,
+          "jordan": 18,
+          "Egypt": 16,
+          "Libya": 11,
+          "Iraq": 11,
+          "learn_arabic": 8,
+          "Syria": 8,
+          "arabs": 7,
+          "Tunisia": 7,
+          "Sudan": 6,
+          "algeria": 4,
+          "Morocco": 3,
+          "Kuwait": 3,
+          "Yemen": 3,
+          "lebanon": 3,
+          "arabic": 3,
+          "Bahrain": 1
+        },
+        "thread_script": {
+          "arabic": 115,
+          "mixed": 19
+        },
+        "dialect_proxy": {
+          "MSA": 79,
+          "EGY": 47,
+          "LEV": 6,
+          "GLF": 1,
+          "NONE": 1
+        },
+        "code_switching": {
+          "False": 115,
+          "True": 19
+        }
+      },
+      "total": {
+        "threads": 871,
+        "comments": 31414
+      }
+    }
+  },
+  "leakage": {
+    "V1": {
+      "thread_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "comment_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "threads_assigned_once": true,
+      "cross_version_shared_threads": 401,
+      "cross_version_shared_comments": 16199,
+      "cross_version_shared_thread_title_conflicts": 0,
+      "cross_version_shared_comment_body_conflicts": 7,
+      "versions_merged": false,
+      "note": "V1 and V2 share thread and comment IDs. They are kept in separate split files; merging them without deduplication would leak identical threads/comments across splits."
+    },
+    "V2": {
+      "thread_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "comment_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "threads_assigned_once": true,
+      "cross_version_shared_threads": 401,
+      "cross_version_shared_comments": 16199,
+      "cross_version_shared_thread_title_conflicts": 0,
+      "cross_version_shared_comment_body_conflicts": 7,
+      "versions_merged": false,
+      "note": "V1 and V2 share thread and comment IDs. They are kept in separate split files; merging them without deduplication would leak identical threads/comments across splits."
+    }
+  },
+  "readiness": {
+    "corpus_integrity": "READY WITH WARNINGS",
+    "supervised_ml": "NOT READY",
+    "reasons": [
+      "Annotation sheet has 0/400 labeled threads; all unit, stance, irony, dialect and key-point columns are empty.",
+      "Only one empty annotation template exists; the guide requires two independent annotator copies before agreement can be computed.",
+      "Splits provided are thread-level and usable for annotation sampling or self-supervised work, not for supervised claim/relation/stance training.",
+      "V1 and V2 share 401 threads and 16199 comment IDs; versions must not be merged without deduplication."
+    ]
+  },
+  "files": [
+    {
+      "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\splits\\V1_corpus_thread_splits.csv",
+      "sha256": "89340a88f865b12590f78f407425bc364ffa04dac57ad854c153f85503eb7c39"
+    },
+    {
+      "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\splits\\V2_corpus_thread_splits.csv",
+      "sha256": "e7ba6eaac69515a7e7c6c49d0022199acff20266768d10037a92515aa0098288"
+    },
+    {
+      "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\splits\\annotation_proposed_splits.csv",
+      "sha256": "67a7d1379cc05487e266ec303f89c3affada732cead6edb9b3f19e3a14c736e6"
+    }
+  ]
+}

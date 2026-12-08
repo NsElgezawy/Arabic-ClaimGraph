@@ -1,0 +1,300 @@
+{
+  "per_year": {
+    "V1": {
+      "threads": {
+        "2018": 10,
+        "2019": 10,
+        "2020": 9,
+        "2021": 10,
+        "2022": 15,
+        "2023": 45,
+        "2024": 93,
+        "2025": 132,
+        "2026": 439
+      },
+      "comments": {
+        "2018": 165,
+        "2019": 126,
+        "2020": 330,
+        "2021": 242,
+        "2022": 443,
+        "2023": 1171,
+        "2024": 2192,
+        "2025": 3028,
+        "2026": 26227
+      }
+    },
+    "V2": {
+      "threads": {
+        "2018": 15,
+        "2019": 31,
+        "2020": 21,
+        "2021": 37,
+        "2022": 94,
+        "2023": 150,
+        "2024": 180,
+        "2025": 143,
+        "2026": 200
+      },
+      "comments": {
+        "2018": 233,
+        "2019": 387,
+        "2020": 1189,
+        "2021": 781,
+        "2022": 2852,
+        "2023": 5456,
+        "2024": 6277,
+        "2025": 3494,
+        "2026": 10745
+      }
+    }
+  },
+  "per_subreddit": {
+    "V1": {
+      "Egypt": 200,
+      "saudiarabia": 150,
+      "jordan": 140,
+      "Iraq": 45,
+      "Syria": 40,
+      "Sudan": 35,
+      "Libya": 35,
+      "arabic": 25,
+      "algeria": 14,
+      "Tunisia": 14,
+      "learn_arabic": 14,
+      "arabs": 12,
+      "Yemen": 10,
+      "lebanon": 9,
+      "Kuwait": 7,
+      "Bahrain": 5,
+      "Morocco": 5,
+      "UAE": 1,
+      "AskMiddleEast": 1,
+      "qatar": 1
+    },
+    "V2": {
+      "saudiarabia": 146,
+      "jordan": 126,
+      "Egypt": 105,
+      "Iraq": 73,
+      "Syria": 59,
+      "Libya": 58,
+      "arabs": 46,
+      "learn_arabic": 44,
+      "Tunisia": 40,
+      "Sudan": 38,
+      "algeria": 25,
+      "Kuwait": 23,
+      "Yemen": 21,
+      "Morocco": 20,
+      "lebanon": 17,
+      "arabic": 16,
+      "Bahrain": 10,
+      "qatar": 2,
+      "AskMiddleEast": 1,
+      "UAE": 1
+    }
+  },
+  "comments_per_thread": {
+    "V1": {
+      "min": 3,
+      "max": 199,
+      "mean": 44.58,
+      "median": 36.0,
+      "p90": 91.0
+    },
+    "V2": {
+      "min": 3,
+      "max": 652,
+      "mean": 36.07,
+      "median": 24.0,
+      "p90": 77.0
+    }
+  },
+  "depth_distribution": {
+    "V1": {
+      "0": 12986,
+      "1": 8007,
+      "2": 4635,
+      "3": 2801,
+      "4": 1737,
+      "5": 1145,
+      "6": 802,
+      "7": 546,
+      "8": 362,
+      "9": 249,
+      "10": 178,
+      "11": 118,
+      "12": 79,
+      "13": 65,
+      "14": 45,
+      "15": 37,
+      "16": 29,
+      "17": 25,
+      "18": 17,
+      "19": 11,
+      "20": 9,
+      "21": 7,
+      "22": 7,
+      "23": 6,
+      "24": 6,
+      "25": 5,
+      "26": 4,
+      "27": 2,
+      "28": 1,
+      "29": 2,
+      "30": 1
+    },
+    "V2": {
+      "0": 12263,
+      "1": 7632,
+      "2": 4302,
+      "3": 2508,
+      "4": 1540,
+      "5": 988,
+      "6": 657,
+      "7": 459,
+      "8": 304,
+      "9": 201,
+      "10": 134,
+      "11": 97,
+      "12": 66,
+      "13": 52,
+      "14": 41,
+      "15": 33,
+      "16": 27,
+      "17": 25,
+      "18": 18,
+      "19": 14,
+      "20": 12,
+      "21": 7,
+      "22": 7,
+      "23": 6,
+      "24": 6,
+      "25": 5,
+      "26": 4,
+      "27": 2,
+      "28": 1,
+      "29": 2,
+      "30": 1
+    }
+  },
+  "language": {
+    "V1": {
+      "stored_script": {
+        "arabic": 27399,
+        "latin": 5495,
+        "mixed": 864,
+        "none": 166
+      },
+      "recomputed_script": {
+        "arabic": 27411,
+        "latin": 5500,
+        "mixed": 847,
+        "none": 166
+      },
+      "recomputed_language": {
+        "arabic": 27411,
+        "english": 5500,
+        "mixed": 847,
+        "none": 166
+      },
+      "arabizi_suspected": 1112,
+      "nonlinguistic": 166
+    },
+    "V2": {
+      "stored_script": {
+        "arabic": 22683,
+        "latin": 7556,
+        "mixed": 978,
+        "none": 197
+      },
+      "recomputed_script": {
+        "arabic": 22692,
+        "latin": 7563,
+        "mixed": 962,
+        "none": 197
+      },
+      "recomputed_language": {
+        "arabic": 22692,
+        "english": 7563,
+        "mixed": 962,
+        "none": 197
+      },
+      "arabizi_suspected": 1384,
+      "nonlinguistic": 197
+    }
+  },
+  "missing_and_duplicates": {
+    "Missing required values": {
+      "V1": 0,
+      "V2": 0
+    },
+    "Duplicate thread IDs": {
+      "V1": 0,
+      "V2": 0
+    },
+    "Duplicate comment IDs": {
+      "V1": 0,
+      "V2": 0
+    },
+    "Missing parent comments": {
+      "V1": 278,
+      "V2": 412
+    },
+    "Duplicate body in thread": {
+      "V1": 230,
+      "V2": 280
+    },
+    "Orphan threads": {
+      "V1": 125,
+      "V2": 128
+    }
+  },
+  "quality_summary": {
+    "total_issues": 12,
+    "by_severity": {
+      "low": 4,
+      "info": 4,
+      "medium": 2,
+      "high": 2
+    },
+    "quarantine_total": 0
+  },
+  "annotation": {
+    "rows": 400,
+    "labeled_threads": 0,
+    "unit_slots_filled": 0,
+    "type_counts": {},
+    "dialect_counts": {},
+    "excerpt_refs": 4578
+  },
+  "splits": {
+    "V1": {
+      "train": 523,
+      "test": 122,
+      "validation": 118
+    },
+    "V2": {
+      "train": 598,
+      "validation": 139,
+      "test": 134
+    },
+    "annotation": {
+      "train": 264,
+      "test": 70,
+      "validation": 66
+    }
+  },
+  "figures": [
+    "C:\\Users\\nselg\\Desktop\\NLP2_project\\reports\\figures\\threads_comments_by_year.png",
+    "C:\\Users\\nselg\\Desktop\\NLP2_project\\reports\\figures\\threads_by_subreddit.png",
+    "C:\\Users\\nselg\\Desktop\\NLP2_project\\reports\\figures\\comments_per_thread.png",
+    "C:\\Users\\nselg\\Desktop\\NLP2_project\\reports\\figures\\depth_distribution.png",
+    "C:\\Users\\nselg\\Desktop\\NLP2_project\\reports\\figures\\language_distribution.png",
+    "C:\\Users\\nselg\\Desktop\\NLP2_project\\reports\\figures\\missing_duplicates.png",
+    "C:\\Users\\nselg\\Desktop\\NLP2_project\\reports\\figures\\issue_severity.png",
+    "C:\\Users\\nselg\\Desktop\\NLP2_project\\reports\\figures\\annotation_coverage.png",
+    "C:\\Users\\nselg\\Desktop\\NLP2_project\\reports\\figures\\split_distribution.png"
+  ]
+}

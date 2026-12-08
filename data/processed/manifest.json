@@ -1,0 +1,187 @@
+{
+  "run": {
+    "timestamp_utc": "2026-12-07T12:45:40.664440+00:00",
+    "python": "3.11.9",
+    "seed": 42
+  },
+  "raw": {
+    "files": [
+      {
+        "version": "V1",
+        "key": "comments_csv",
+        "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V1\\arabic-reddit-comments.csv.txt",
+        "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V1\\arabic-reddit-comments.csv",
+        "original_sha256": "7a5d177212fab78a6ad1191f4c5c21b6ad08443bb6fe3fb8fbc4c8258a6f2450",
+        "copy_sha256": "7a5d177212fab78a6ad1191f4c5c21b6ad08443bb6fe3fb8fbc4c8258a6f2450",
+        "bytes": 11449946,
+        "verified": true
+      },
+      {
+        "version": "V1",
+        "key": "threads_csv",
+        "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V1\\threads-e57428d8.csv.txt",
+        "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V1\\threads.csv",
+        "original_sha256": "8529944a1d63bf3bfd38ec21d2e61199bb2a133c7cefc6ad808c2df3c8971367",
+        "copy_sha256": "8529944a1d63bf3bfd38ec21d2e61199bb2a133c7cefc6ad808c2df3c8971367",
+        "bytes": 145774,
+        "verified": true
+      },
+      {
+        "version": "V1",
+        "key": "threads_jsonl",
+        "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V1\\arabic-reddit-threads.jsonl.txt",
+        "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V1\\arabic-reddit-threads.jsonl",
+        "original_sha256": "9503744fe3c70c8e57ed766e4535079556983e7b1b949fbd084d5b689731fe45",
+        "copy_sha256": "9503744fe3c70c8e57ed766e4535079556983e7b1b949fbd084d5b689731fe45",
+        "bytes": 16434836,
+        "verified": true
+      },
+      {
+        "version": "V2",
+        "key": "comments_csv",
+        "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\arabic-reddit-comments-v2.csv.txt",
+        "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V2\\arabic-reddit-comments-v2.csv",
+        "original_sha256": "7fc9699550936a16c3ad4cdcab86686e9e038180a0b8c7bb0421b9dca00dc67b",
+        "copy_sha256": "7fc9699550936a16c3ad4cdcab86686e9e038180a0b8c7bb0421b9dca00dc67b",
+        "bytes": 10944373,
+        "verified": true
+      },
+      {
+        "version": "V2",
+        "key": "threads_csv",
+        "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\arabic-reddit-threads-v2.csv.txt",
+        "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V2\\arabic-reddit-threads-v2.csv",
+        "original_sha256": "9115ccb90c7d928b7453cdb726ef82e90f56d52578cfa905da272199aee17802",
+        "copy_sha256": "9115ccb90c7d928b7453cdb726ef82e90f56d52578cfa905da272199aee17802",
+        "bytes": 200196,
+        "verified": true
+      },
+      {
+        "version": "V2",
+        "key": "threads_jsonl",
+        "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\arabic-reddit-threads-v2.jsonl.txt",
+        "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V2\\arabic-reddit-threads-v2.jsonl",
+        "original_sha256": "8f9d48ccd9d23674d7b9c479f0ece8632ab5b7dc6b22ba31e359ecb385c01299",
+        "copy_sha256": "8f9d48ccd9d23674d7b9c479f0ece8632ab5b7dc6b22ba31e359ecb385c01299",
+        "bytes": 17084637,
+        "verified": true
+      },
+      {
+        "version": "V2",
+        "key": "annotation_sheet",
+        "original": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\annotation_sheet-de5c1448.csv.txt",
+        "copy": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\raw\\V2\\annotation_sheet.csv",
+        "original_sha256": "a197ea383603105d436dd713b83d032a640c2313575486871936fcf01c8d1228",
+        "copy_sha256": "a197ea383603105d436dd713b83d032a640c2313575486871936fcf01c8d1228",
+        "bytes": 1569999,
+        "verified": true
+      }
+    ]
+  },
+  "processed": {
+    "processed": [
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\processed\\V1_comments.csv",
+        "rows": 33924,
+        "sha256": "1798243d03614f4a01b17eab93486fc878bf9f09ba047297f57662c1e0ad3f34"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\processed\\V1_threads.csv",
+        "rows": 763,
+        "sha256": "432e89259f0b51d71de8e103ff7507f9475ef0a8882ff00976e36fe3be685927"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\processed\\V2_comments.csv",
+        "rows": 31414,
+        "sha256": "0ed861be4856c7d57a335f92c61079dd4bba24a634178f5285dd3723ebbc732a"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\processed\\V2_threads.csv",
+        "rows": 871,
+        "sha256": "a4c6cd1458d20ff1e6b7c833f913051ab4fc1e869ea6b66ce5f0b1703c15ada2"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\processed\\orphan_records.csv",
+        "rows": 690,
+        "sha256": "f7f6d0352f884f312abe2a7227042ea1d1af615c5610358f171bf3b3e68fb947"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\annotations\\annotation_sheet_normalized.csv",
+        "rows": 400,
+        "sha256": "a2dd46c370a484672dce439ad71dcd79e2c6f213f04d50311d2a044dc1c79f5a"
+      }
+    ],
+    "inputs": {
+      "V1": {
+        "comments_csv": {
+          "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V1\\arabic-reddit-comments.csv.txt",
+          "sha256": "7a5d177212fab78a6ad1191f4c5c21b6ad08443bb6fe3fb8fbc4c8258a6f2450"
+        },
+        "threads_csv": {
+          "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V1\\threads-e57428d8.csv.txt",
+          "sha256": "8529944a1d63bf3bfd38ec21d2e61199bb2a133c7cefc6ad808c2df3c8971367"
+        },
+        "threads_jsonl": {
+          "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V1\\arabic-reddit-threads.jsonl.txt",
+          "sha256": "9503744fe3c70c8e57ed766e4535079556983e7b1b949fbd084d5b689731fe45"
+        }
+      },
+      "V2": {
+        "comments_csv": {
+          "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\arabic-reddit-comments-v2.csv.txt",
+          "sha256": "7fc9699550936a16c3ad4cdcab86686e9e038180a0b8c7bb0421b9dca00dc67b"
+        },
+        "threads_csv": {
+          "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\arabic-reddit-threads-v2.csv.txt",
+          "sha256": "9115ccb90c7d928b7453cdb726ef82e90f56d52578cfa905da272199aee17802"
+        },
+        "threads_jsonl": {
+          "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\arabic-reddit-threads-v2.jsonl.txt",
+          "sha256": "8f9d48ccd9d23674d7b9c479f0ece8632ab5b7dc6b22ba31e359ecb385c01299"
+        },
+        "annotation_sheet": {
+          "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\V2\\annotation_sheet-de5c1448.csv.txt",
+          "sha256": "a197ea383603105d436dd713b83d032a640c2313575486871936fcf01c8d1228"
+        }
+      }
+    },
+    "seed": 42
+  },
+  "clean": {
+    "clean": [
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\quarantine\\V1_invalid_records.csv",
+        "sha256": "2f128d4024b251fc18a05a584170cc252c78f30bfb48d3fb96fd1d027fa8a4ef"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\clean\\V1\\clean_comments.csv",
+        "sha256": "1798243d03614f4a01b17eab93486fc878bf9f09ba047297f57662c1e0ad3f34"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\clean\\V1\\clean_threads.csv",
+        "sha256": "6e36af67b7954344118c6293dbc6965cce61e906f022c6db43db2aa636b20340"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\clean\\V1\\clean_threads.jsonl",
+        "sha256": "9503744fe3c70c8e57ed766e4535079556983e7b1b949fbd084d5b689731fe45"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\quarantine\\V2_invalid_records.csv",
+        "sha256": "2f128d4024b251fc18a05a584170cc252c78f30bfb48d3fb96fd1d027fa8a4ef"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\clean\\V2\\clean_comments.csv",
+        "sha256": "0ed861be4856c7d57a335f92c61079dd4bba24a634178f5285dd3723ebbc732a"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\clean\\V2\\clean_threads.csv",
+        "sha256": "c3ba7aecc0b3699297e30bf93db572f2e7688a49473cc50137f572c164438e8d"
+      },
+      {
+        "path": "C:\\Users\\nselg\\Desktop\\NLP2_project\\data\\clean\\V2\\clean_threads.jsonl",
+        "sha256": "8f9d48ccd9d23674d7b9c479f0ece8632ab5b7dc6b22ba31e359ecb385c01299"
+      }
+    ],
+    "seed": 42
+  }
+}
