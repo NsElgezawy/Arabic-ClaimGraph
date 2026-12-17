@@ -1,0 +1,612 @@
+{
+  "generated_at_utc": "2026-12-15T03:07:12+00:00",
+  "environment": {
+    "python": "3.11.9",
+    "pandas": "3.0.2",
+    "numpy": "2.4.4",
+    "scikit_learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "raw_file": {
+    "path": "x_dataset.csv",
+    "sha256": "9dd77fcb8e4790b7df34aae37786dbe8d11a3603c4658a80647b1723ee1d71e6",
+    "rows": 6826,
+    "columns": 15
+  },
+  "raw": {
+    "rows": 6826,
+    "columns": 15,
+    "unique_ids": 6826,
+    "unique_main_posts": 340,
+    "unique_targets": 212,
+    "unique_main_target_pairs": 340,
+    "mains_with_exactly_one_target": 340,
+    "target_effectively_empty_rows": 14,
+    "rows_with_target_span": 6730,
+    "rows_without_target_span": 96,
+    "annotator_vote_count_distribution": {
+      "2": 3757,
+      "3": 3069
+    },
+    "annotator_vote_ties": 0,
+    "majority_equals_vote_mode": 6826,
+    "rows_with_nonstandard_annotator_vote": 78,
+    "nonstandard_annotator_vote_counts": {
+      "query": 26,
+      "not claim": 42,
+      "repeated": 10
+    },
+    "label_value_counts": {
+      "0.0": 2628,
+      "2.0": 2300,
+      "1.0": 1898
+    },
+    "majority_value_counts": {
+      "support": 2628,
+      "comment": 2300,
+      "deny": 1898
+    },
+    "label_majority_mapping": {
+      "support": 0,
+      "deny": 1,
+      "comment": 2
+    }
+  },
+  "annotations": {
+    "coverage": {
+      "stance_target_47": 3798,
+      "stance_target_54": 714,
+      "stance_target_55": 2107,
+      "stance_target_67": 1574,
+      "stance_target_70": 5695,
+      "stance_target_71": 47,
+      "stance_target_73": 20,
+      "stance_target_79": 2766
+    },
+    "rows_with_nonstandard_vote": 78,
+    "nonstandard_vote_counts": {
+      "query": 26,
+      "not claim": 42,
+      "repeated": 10
+    },
+    "mean_agreement": 0.9271
+  },
+  "cleaning": {
+    "empty_after_light_clean_posts": 0,
+    "empty_after_light_clean_replies": 0,
+    "empty_after_normalization_posts": 0,
+    "empty_after_normalization_replies": 8,
+    "span_tags_remaining_after_clean": 0,
+    "urls_remaining_after_normalization": 0,
+    "mentions_remaining_after_normalization": 0,
+    "emojis_remaining_after_normalization": 0
+  },
+  "deduplication": {
+    "rows_before": 6826,
+    "rows_after": 6811,
+    "target_functionally_determined_by_main": true,
+    "unique_keys_with_target": 6811,
+    "unique_keys_without_target": 6811,
+    "exact_duplicate_groups": 13,
+    "exact_duplicate_rows_in_groups": 28,
+    "exact_duplicate_rows_removed": 15,
+    "exact_duplicate_conflicting_label_groups": 0,
+    "near_duplicate_groups_within_post": 70,
+    "near_duplicate_rows_within_post": 168,
+    "near_duplicate_conflicting_label_groups_within_post": 2,
+    "near_duplicate_conflicting_label_rows_within_post": 5,
+    "cross_post_exact_reply_groups": 8,
+    "cross_post_exact_reply_rows": 16,
+    "cross_post_exact_reply_conflicting_label_groups": 1,
+    "cross_post_normalized_reply_groups": 124,
+    "cross_post_normalized_reply_rows": 356,
+    "cross_post_normalized_reply_conflicting_label_groups": 14
+  },
+  "processed": {
+    "rows": 6811,
+    "columns": 21,
+    "label_counts": {
+      "support": 2617,
+      "comment": 2298,
+      "deny": 1896
+    },
+    "label_percentages": {
+      "support": 38.42,
+      "comment": 33.74,
+      "deny": 27.84
+    },
+    "excluded_rows": 8,
+    "exclusion_reasons": {
+      "empty_normalized_reply": 8
+    }
+  },
+  "model_ready": {
+    "rows": 6803,
+    "columns": 21,
+    "label_counts": {
+      "support": 2617,
+      "comment": 2290,
+      "deny": 1896
+    },
+    "label_percentages": {
+      "support": 38.47,
+      "comment": 33.66,
+      "deny": 27.87
+    },
+    "posts": 340
+  },
+  "posts": {
+    "count": 340,
+    "model_ready_posts": 340,
+    "with_target_span": 338,
+    "without_target_span": 2,
+    "replies_per_post": {
+      "min": 1,
+      "median": 11.0,
+      "mean": 20.03,
+      "max": 185
+    },
+    "model_ready_replies_per_post": {
+      "min": 1,
+      "median": 11.0,
+      "mean": 20.01,
+      "max": 185
+    }
+  },
+  "text_lengths": {
+    "post_clean": {
+      "count": 340,
+      "min": 31,
+      "p25": 115.75,
+      "median": 178.0,
+      "mean": 183.06,
+      "p75": 260.25,
+      "max": 304
+    },
+    "reply_clean": {
+      "count": 6811,
+      "min": 15,
+      "p25": 61.0,
+      "median": 106.0,
+      "mean": 129.74,
+      "p75": 188.0,
+      "max": 395
+    },
+    "reply_norm": {
+      "count": 6811,
+      "min": 0,
+      "p25": 43.0,
+      "median": 86.0,
+      "mean": 108.62,
+      "p75": 161.0,
+      "max": 280
+    }
+  },
+  "target_removal": {
+    "target_present_in_processed": false,
+    "target_present_in_modeling": false,
+    "target_entity_text_remains_in_source_post": true,
+    "target_column_removed_from": [
+      "replies_processed.csv",
+      "posts.csv",
+      "replies_annotations.csv",
+      "stance_features.csv",
+      "stance_labels.csv",
+      "stance_splits.csv",
+      "text_corpus.csv"
+    ]
+  },
+  "splits": {
+    "seed": 57,
+    "method": "GroupShuffleSplit on connected components of main posts sharing exact cleaned reply text",
+    "seed_search": {
+      "candidate_range": [
+        0,
+        199
+      ],
+      "candidates_evaluated": 200,
+      "selected_score": 0.196007,
+      "criterion": "3 * row_fraction_error + class_distribution_error"
+    },
+    "target_fractions": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "group_count": 333,
+    "post_count": 340,
+    "row_count": 6803,
+    "splits": {
+      "train": {
+        "rows": 4749,
+        "posts": 240,
+        "groups": 233,
+        "label_counts": {
+          "support": 1858,
+          "comment": 1593,
+          "deny": 1298
+        },
+        "label_percentages": {
+          "support": 39.12,
+          "comment": 33.54,
+          "deny": 27.33
+        }
+      },
+      "validation": {
+        "rows": 1083,
+        "posts": 50,
+        "groups": 50,
+        "label_counts": {
+          "support": 377,
+          "comment": 358,
+          "deny": 348
+        },
+        "label_percentages": {
+          "support": 34.81,
+          "comment": 33.06,
+          "deny": 32.13
+        }
+      },
+      "test": {
+        "rows": 971,
+        "posts": 50,
+        "groups": 50,
+        "label_counts": {
+          "support": 382,
+          "comment": 339,
+          "deny": 250
+        },
+        "label_percentages": {
+          "support": 39.34,
+          "comment": 34.91,
+          "deny": 25.75
+        }
+      }
+    },
+    "leakage_checks": {
+      "post_in_multiple_splits": 0,
+      "split_group_in_multiple_splits": 0,
+      "exact_cleaned_reply_in_multiple_splits": 0,
+      "normalized_reply_groups_spanning_splits": 58,
+      "normalized_reply_rows_in_cross_split_groups": 187
+    }
+  },
+  "validation": {
+    "validated_at_utc": "2026-12-15T03:07:18+00:00",
+    "all_passed": true,
+    "checks_run": 66,
+    "checks_passed": 66,
+    "checks": [
+      {
+        "check": "raw_file_sha256_unchanged",
+        "passed": true,
+        "detail": "9dd77fcb8e4790b7df34aae37786dbe8d11a3603c4658a80647b1723ee1d71e6"
+      },
+      {
+        "check": "raw_row_count_unchanged",
+        "passed": true,
+        "detail": "6826 rows"
+      },
+      {
+        "check": "raw_columns_unchanged",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "reloaded_row_counts",
+        "passed": true,
+        "detail": "posts=340, replies=6811, features=6803, labels=6803, splits=6803"
+      },
+      {
+        "check": "reloaded_columns_match",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_column::posts",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_annotator_columns::posts",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_column::replies_processed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_annotator_columns::replies_processed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_column::replies_annotations",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_annotator_columns::replies_annotations",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_column::duplicates_removed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_annotator_columns::duplicates_removed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_column::stance_features",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_annotator_columns::stance_features",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_column::stance_labels",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_annotator_columns::stance_labels",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_column::stance_splits",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_annotator_columns::stance_splits",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_column::text_corpus",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "no_target_annotator_columns::text_corpus",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "features_forbid_majority",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "corpus_forbid_majority",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "features_forbid_label_id",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "corpus_forbid_label_id",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "features_forbid_label_name",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "corpus_forbid_label_name",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "features_forbid_label",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "corpus_forbid_label",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "features_forbid_target",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "corpus_forbid_target",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "replies_id_unique",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "posts_id_unique",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "features_id_unique",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "labels_id_unique",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "splits_id_unique",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "all_raw_ids_accounted_for",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "processed_and_removed_ids_disjoint",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "partition_arithmetic",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "feature_label_split_ids_equal",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "text_corpus_ids_equal_model_ready",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "original_post_text_round_trip",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "original_reply_text_round_trip",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "labels_numeric_valid",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "labels_mapping_consistent",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "labels_match_processed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "duplicate_key_unique_after_cleaning",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "model_ready_partition",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "excluded_rows_consistency",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "post_reply_count_sums",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "post_model_ready_sums",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "post_ids_cover_replies",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "split_label_join_complete",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "split_values_valid",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "split_post_grouping",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "split_group_grouping",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "split_nonempty::train",
+        "passed": true,
+        "detail": "4749 rows"
+      },
+      {
+        "check": "split_has_all_classes::train",
+        "passed": true,
+        "detail": "['0', '1', '2']"
+      },
+      {
+        "check": "split_nonempty::validation",
+        "passed": true,
+        "detail": "1083 rows"
+      },
+      {
+        "check": "split_has_all_classes::validation",
+        "passed": true,
+        "detail": "['0', '1', '2']"
+      },
+      {
+        "check": "split_nonempty::test",
+        "passed": true,
+        "detail": "971 rows"
+      },
+      {
+        "check": "split_has_all_classes::test",
+        "passed": true,
+        "detail": "['0', '1', '2']"
+      },
+      {
+        "check": "exact_reply_no_cross_split",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "statistics_json_reloadable",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "split_summary_json_reloadable",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "statistics_matches_disk",
+        "passed": true,
+        "detail": ""
+      }
+    ]
+  }
+}
