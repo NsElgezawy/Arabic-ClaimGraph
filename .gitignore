@@ -13,3 +13,6 @@
 !/config/
 /config/*
 !/config/split_v05.json
+!/docs/
+/docs/*
+!/docs/Arabic_ClaimGraph_PRD_v0.5.docx
