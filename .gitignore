@@ -1,0 +1,15 @@
+# Only reviewed publication files are allowed by default.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/notebooks/
+/notebooks/*
+!/notebooks/claimgraph_v05.ipynb
+!/reports/
+/reports/*
+!/reports/preprocessing_v05.md
+!/config/
+/config/*
+!/config/split_v05.json
