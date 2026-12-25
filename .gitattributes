@@ -3,3 +3,9 @@
 /reports/preprocessing_v05.md text eol=lf
 /README.md text eol=lf
 /requirements.txt text eol=lf
+"/notebooks/emotion detection.ipynb" text eol=lf
+/src/__init__.py text eol=lf
+/src/emotion_detection.py text eol=lf
+/src/emotion_config.json text eol=lf
+/data/emotion_detection/emotion_summary.json text eol=lf
+/reports/figures/emotion_detection/emotion_detection_overview.png binary

@@ -1,0 +1,51 @@
+{
+    "average_confidence": 0.7470382994057936,
+    "average_margin": 0.5867829041206829,
+    "confident_predictions": 5444,
+    "display_emotion_distribution": {
+        "anger": 1866,
+        "fear": 40,
+        "joy": 1479,
+        "love": 392,
+        "none": 1,
+        "sadness": 248,
+        "surprise": 730,
+        "sympathy": 688,
+        "uncertain": 1314
+    },
+    "dominant_emotion_distribution": {
+        "anger": 158,
+        "joy": 86,
+        "love": 12,
+        "mixed": 37,
+        "sadness": 2,
+        "surprise": 14,
+        "sympathy": 23,
+        "uncertain": 3
+    },
+    "post_split_distribution": {
+        "test": 49,
+        "train": 237,
+        "validation": 49
+    },
+    "raw_emotion_distribution": {
+        "anger": 2080,
+        "fear": 56,
+        "joy": 1928,
+        "love": 591,
+        "none": 1,
+        "sadness": 377,
+        "surprise": 940,
+        "sympathy": 785
+    },
+    "split_distribution": {
+        "test": 1014,
+        "train": 4730,
+        "validation": 1014
+    },
+    "total_posts": 335,
+    "total_replies": 6758,
+    "uncertain_predictions": 1314,
+    "uncertainty_rate": 0.1944362237348328,
+    "unique_replies": 6577
+}

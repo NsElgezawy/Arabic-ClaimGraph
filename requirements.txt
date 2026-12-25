@@ -8,3 +8,5 @@ ipykernel==7.2.0
 matplotlib==3.10.8
 arabic-reshaper==3.0.0
 python-bidi==0.6.12
+seaborn>=0.13
+tqdm>=4.66

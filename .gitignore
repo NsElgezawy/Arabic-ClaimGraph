@@ -17,3 +17,25 @@
 /docs/*
 !/docs/Arabic_ClaimGraph_PRD_v0.5.docx
 !/notebooks/twitter pipeline.ipynb
+# Emotion detection (A1): notebook, module, config, summary and dashboard.
+!/notebooks/emotion detection.ipynb
+!/src/
+/src/*
+!/src/__init__.py
+!/src/emotion_detection.py
+!/src/emotion_config.json
+!/data/
+/data/*
+!/data/emotion_detection/
+/data/emotion_detection/*
+!/data/emotion_detection/emotion_summary.json
+!/reports/figures/
+/reports/figures/*
+!/reports/figures/emotion_detection/
+/reports/figures/emotion_detection/*
+!/reports/figures/emotion_detection/emotion_detection_overview.png
+# Row-level emotion exports and caches stay local.
+**/__pycache__/
+*.py[cod]
+/data/emotion_detection/*.csv
+/.cache/
