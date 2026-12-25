@@ -4,7 +4,7 @@
 
 Arabic ClaimGraph explores how people might respond to an Arabic post and what a discussion can reveal about its source. The [v0.5 product plan](docs/Arabic_ClaimGraph_PRD_v0.5.docx) covers ten hypothetical replies, comparison of two drafts and reconstruction of a plausible post from replies.
 
-**Current status** — The ExaASC pilot includes preprocessing, frozen sentiment inference and dataset preparation for all four models. Training, generation, downstream evaluation and application integration remain planned. The pilot uses existing annotations and automatic scores without manual labeling.
+**Current status** — The ExaASC pilot includes preprocessing, frozen sentiment inference and dataset preparation for all four models, and M1 (audience sentiment prediction) is trained and evaluated — see below. M2–M4 training, generation, downstream evaluation and application integration remain planned. The pilot uses existing annotations and automatic scores without manual labeling.
 
 ## Planned model behavior
 
@@ -78,9 +78,30 @@ results["predictions"]        # per-reply labels, probabilities and flags
 
 `predict_emotions(texts)` returns the per-reply DataFrame only. The model loads lazily on first use and runs on CUDA when available, otherwise CPU. Row-level exports (`reply_emotions.csv`, `emotion_predictions.csv`, `post_emotion_profiles.csv`) stay local under `data/emotion_detection` and are gitignored; only the aggregate summary and dashboard are published.
 
+## M1 · Audience sentiment prediction
+
+M1 estimates the positive, neutral and negative reply shares for a post.
+The published model (`models/M1/ridge_model.joblib`, config in
+`models/M1/config.json`) is a Ridge regression (alpha = 100) over mean-pooled
+embeddings from `asafaya/bert-base-arabic`, with clip-and-normalize output.
+The full training and evaluation run is in
+`notebooks/audience_sentiment_prediction.ipynb`; tables and figures are in
+`reports/M1/`.
+
+On the validation split, Arabic BERT + Ridge was the best of the compared
+encoders (MAE 0.1394, vs MARBERT 0.1409 and TF-IDF 0.1709). Final test
+results, with the model selected on validation only:
+
+| Model | MAE | RMSE | JS divergence | Improvement over training mean |
+| --- | ---: | ---: | ---: | ---: |
+| Training Mean | 0.1999 | 0.2516 | 0.1086 | — |
+| Arabic BERT + Ridge | 0.1495 | 0.1998 | 0.0752 | 25.2% |
+
+![M1 model comparison](reports/M1/figures/model_comparison.png)
+
 ## Evaluation plan
 
-Compare M1 with the training mean and M2 with the majority class. For M4, use out-of-fold M2 predictions on training posts and compare reconstruction with and without stance. Compare prompt-only generation with separate LoRA adapters on a shared model. Weight posts equally, select settings on validation and reserve test for final scoring.
+M1 is compared with the training mean (done — see above); compare M2 with the majority class. For M4, use out-of-fold M2 predictions on training posts and compare reconstruction with and without stance. Compare prompt-only generation with separate LoRA adapters on a shared model. Weight posts equally, select settings on validation and reserve test for final scoring.
 
 ## Explore the original Twitter sample
 
