@@ -60,6 +60,12 @@ Sentiment is a proxy. Stance does not necessarily indicate agreement with the po
 
 Compare M1 with the training mean and M2 with the majority class. For M4, use out-of-fold M2 predictions on training posts and compare reconstruction with and without stance. Compare prompt-only generation with separate LoRA adapters on a shared model. Weight posts equally, select settings on validation and reserve test for final scoring.
 
+## Explore the original Twitter sample
+
+Run [the merged exploration notebook](notebooks/twitter_pipeline_merged.ipynb) for annotation coverage, post and reply counts, and Arabic stance charts. It keeps all 6,826 source rows for annotation analysis and uses 6,811 distinct labeled pairs for charts. The v0.5 model pipeline applies additional cleaning and uses 6,758 pairs. Exploratory files stay in `data/twitter_eda` and include targets for analysis only.
+
+The [original](notebooks/twitter_pipeline.ipynb), [version 2](notebooks/twitter_pipeline_version2.ipynb) and [version 3](notebooks/twitter_pipeline_version3.ipynb) are preserved for reference. Only the merged notebook is needed for exploration.
+
 ## Publication scope
 
 The v0.5 update reuses the existing source CSV. New row-level exports, local archives and model weights stay local. Review new paths before extending the allowlist in .gitignore. Dataset and model access remain subject to their respective terms.
