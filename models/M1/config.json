@@ -1,0 +1,13 @@
+{
+    "alpha": 100.0,
+    "encoder": "asafaya/bert-base-arabic",
+    "max_length": 256,
+    "normalization": "clip_and_normalize",
+    "pooling": "mean",
+    "revision": "39ecd286ebaadb68d0dea2381b8ed1ce01360f13",
+    "targets": [
+        "positive",
+        "neutral",
+        "negative"
+    ]
+}

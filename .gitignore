@@ -39,3 +39,22 @@
 *.py[cod]
 /data/emotion_detection/*.csv
 /.cache/
+# M1 audience sentiment prediction: notebook, model, config, reports and figures.
+!/notebooks/audience_sentiment_prediction.ipynb
+!/models/
+/models/*
+!/models/M1/
+/models/M1/*
+!/models/M1/ridge_model.joblib
+!/models/M1/config.json
+!/reports/M1/
+/reports/M1/*
+!/reports/M1/final_test_results.csv
+!/reports/M1/hyperparameter_tuning.csv
+!/reports/M1/learning_curves.csv
+!/reports/M1/model_comparison.csv
+!/reports/M1/figures/
+/reports/M1/figures/*
+!/reports/M1/figures/target_distribution.png
+!/reports/M1/figures/model_comparison.png
+!/reports/M1/figures/learning_curves.png
