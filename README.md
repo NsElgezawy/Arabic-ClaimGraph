@@ -1,6 +1,6 @@
 # Arabic ClaimGraph
 
-[Product requirements v0.5 (DOCX)](docs/Arabic_ClaimGraph_PRD_v0.5.docx) | [Preprocessing notebook](notebooks/claimgraph_v05.ipynb) | [Data report](reports/preprocessing_v05.md)
+[Product requirements v0.5 (DOCX)](docs/Arabic_ClaimGraph_PRD_v0.5.docx) | [Preprocessing notebook](notebooks/preprocessing.ipynb) | [Data report](reports/preprocessing_v05.md)
 
 Arabic ClaimGraph explores how people might respond to an Arabic post and what a discussion can reveal about its source. The [v0.5 product plan](docs/Arabic_ClaimGraph_PRD_v0.5.docx) covers ten hypothetical replies, comparison of two drafts and reconstruction of a plausible post from replies.
 
@@ -38,7 +38,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-3. Open [the notebook](notebooks/claimgraph_v05.ipynb) in VS Code with the Jupyter extension. Select the virtual environment and run all cells in order. The first inference downloads about 437 MB of [CAMeLBERT-DA](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-da-sentiment) files in addition to Python packages. Weights and scores are cached under `~/.cache/claimgraph`.
+3. Open [preprocessing.ipynb](notebooks/preprocessing.ipynb) in VS Code with the Jupyter extension. Select the virtual environment and run all cells in order. The first inference downloads about 437 MB of [CAMeLBERT-DA](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-da-sentiment) files in addition to Python packages. Weights and scores are cached under `~/.cache/claimgraph`.
 
 ## Outputs
 

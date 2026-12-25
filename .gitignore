@@ -6,7 +6,7 @@
 !/requirements.txt
 !/notebooks/
 /notebooks/*
-!/notebooks/claimgraph_v05.ipynb
+!/notebooks/preprocessing.ipynb
 !/reports/
 /reports/*
 !/reports/preprocessing_v05.md
