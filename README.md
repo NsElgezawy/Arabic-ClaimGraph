@@ -62,7 +62,7 @@ Compare M1 with the training mean and M2 with the majority class. For M4, use ou
 
 ## Explore the original Twitter sample
 
-Run [the merged exploration notebook](notebooks/twitter_pipeline_merged.ipynb) for annotation coverage, post and reply counts, and Arabic stance charts. It keeps all 6,826 source rows for annotation analysis and uses 6,811 distinct labeled pairs for charts. The v0.5 model pipeline applies additional cleaning and uses 6,758 pairs. Exploratory files stay in `data/twitter_eda` and include targets for analysis only.
+Run [the merged exploration notebook](notebooks/twitter%20pipeline.ipynb) for annotation coverage, post and reply counts, and Arabic stance charts. It keeps all 6,826 source rows for annotation analysis and uses 6,811 distinct labeled pairs for charts. The v0.5 model pipeline applies additional cleaning and uses 6,758 pairs. Exploratory files stay in `data/twitter_eda` and include targets for analysis only.
 
 ## Publication scope
 
