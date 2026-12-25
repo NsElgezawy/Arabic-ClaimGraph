@@ -1,0 +1,2 @@
+candidate,prior_multipliers,macro_f1,accuracy,log_loss,post_weighted_f1,mean_post_accuracy
+MARBERT fine-tuned,"(1.0, 1.05, 0.95)",0.7230617693236342,0.7298097251585624,0.6435104690184185,0.6653873776556646,0.6863969324950813
