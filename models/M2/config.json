@@ -1,0 +1,34 @@
+{
+  "base_model": "UBC-NLP/MARBERT",
+  "batch": 32,
+  "class_weights": "balanced (per fit subset)",
+  "final_epochs": 2,
+  "fold_best_epochs": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "frozen": "embeddings + bottom 6 layers",
+  "label_smoothing": 0.05,
+  "labels": [
+    "support",
+    "deny",
+    "comment"
+  ],
+  "lr": 2e-05,
+  "manifest_sha256": "f8b536c09fb1f009bc565676b718df07ee380c7df501c3c4c05a5419ed7d83ee",
+  "max_length": 192,
+  "model": "MARBERT fine-tuned",
+  "prior_multipliers": [
+    1.0,
+    1.05,
+    0.95
+  ],
+  "revision": "88e1fa192dd723cf0b3563500aec46209762eb22",
+  "seed": 42,
+  "selection": "early stopping on inner post-disjoint split per fold; priors on OOF; final epochs = median fold best epoch; test evaluated once",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1"
+}
