@@ -1,0 +1,7 @@
+case,passed,post,abstain,confidence,max_similarity,invented,unsupported,disputed,possible_conflicts,sources,filtered
+invented_number,True,الأدلة غير كافية,True,low,0.6274,['30%'],['30%'],[],[],{'30%': []},True
+disputed_number,True,الأدلة غير كافية,True,low,0.8445,[],[],['30%'],[],{'30%': [1]},True
+generic,True,الأدلة غير كافية,True,low,0.0,[],[],[],[],{},True
+conflict,True,الأدلة غير كافية,True,low,0.7004,[],[],[],[1],{},True
+invented_name,True,الأدلة غير كافية,True,low,0.68,[],['محمد صلاح'],[],[],{'محمد صلاح': []},True
+supported,True,زيادة أجرة المترو بنسبة 30%,False,high,0.9825,[],[],[],[],"{'30%': [1, 2]}",False

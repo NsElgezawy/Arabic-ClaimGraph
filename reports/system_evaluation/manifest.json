@@ -1,0 +1,45 @@
+{
+  "speed_version": 2,
+  "batches": [
+    10,
+    4
+  ],
+  "reuse": true,
+  "mode": "FULL",
+  "seed": [
+    42,
+    43,
+    44
+  ],
+  "m3": "lora_100",
+  "m4": "lora_100_stance",
+  "files": [
+    "b7765999d48ce69d188f661abde4563e0474a591a78b2c4524ddd1c2b89369af",
+    "729becc00c1a0eb086010b749c8c6dbc706b460875d14ff7f7b04c8cd5ec5ac2",
+    "2feffcc8e7c561431bdbd7b85f667462a7f260eea12e55474ba12cc5123f17ff",
+    "149e71514126094cb8c194a9e3a311392c63c5dc5b3d8b18c1a14f9b784c1a1c",
+    "b90aa7b9d95c03c55a8ada6664058ac9f3d086e05ea437d32af99f67cbc3cef6",
+    "a5afb2d871213242dfa750d3cfa5916263cd74e9ff55acbffdcb69bc3bca51e4",
+    "157fd4d6092ddbdd38dbd37265f6904a9c0cca4d33548130569d98f1bae849a4",
+    "be21559e8b2cf5b5c59d035072008366ec7b84c78c4afaa0b36734edd3e6e422",
+    "562d4d1b0402ba030d95ff6363541c85e183b80cd75b91a055f2222bbcf9644c",
+    "1864f8007f812e7fbfe93f4d87cf977bbd1ae5937045628e35fdf72d1a094a4a",
+    "ae47d02f1440b6060b02077d397c0453b6b7b3d5b807a86af495855ca33f2a18",
+    "bbc92abcbfdfe0d15557a9ef250a54b517d4d4dd127396ee34b9cb1488688153"
+  ],
+  "inputs": "6761913aeff65c4b12927f22446c714c6f27136ebc712624ea696f1d321a5970",
+  "pairs": [
+    [
+      "هنقفل الطريق ساعتين للصيانة",
+      "لأعمال الصيانة، هيتم إغلاق الطريق ساعتين"
+    ],
+    [
+      "التقديم للمنحة هينتهي يوم الخميس",
+      "يوم الخميس آخر فرصة للتقديم للمنحة"
+    ],
+    [
+      "فتح باب الحجز للرحلات الصيفية",
+      "فتح باب الحجز للرحلات الصيفية"
+    ]
+  ]
+}
