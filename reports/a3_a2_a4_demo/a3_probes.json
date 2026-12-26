@@ -1,0 +1,109 @@
+[
+  {
+    "case": "invented_number",
+    "passed": true,
+    "post": "الأدلة غير كافية",
+    "abstain": true,
+    "confidence": "low",
+    "max_similarity": 0.6274,
+    "invented": [
+      "30%"
+    ],
+    "unsupported": [
+      "30%"
+    ],
+    "disputed": [],
+    "possible_conflicts": [],
+    "sources": {
+      "30%": []
+    },
+    "filtered": true
+  },
+  {
+    "case": "disputed_number",
+    "passed": true,
+    "post": "الأدلة غير كافية",
+    "abstain": true,
+    "confidence": "low",
+    "max_similarity": 0.8445,
+    "invented": [],
+    "unsupported": [],
+    "disputed": [
+      "30%"
+    ],
+    "possible_conflicts": [],
+    "sources": {
+      "30%": [
+        1
+      ]
+    },
+    "filtered": true
+  },
+  {
+    "case": "generic",
+    "passed": true,
+    "post": "الأدلة غير كافية",
+    "abstain": true,
+    "confidence": "low",
+    "max_similarity": 0.0,
+    "invented": [],
+    "unsupported": [],
+    "disputed": [],
+    "possible_conflicts": [],
+    "sources": {},
+    "filtered": true
+  },
+  {
+    "case": "conflict",
+    "passed": true,
+    "post": "الأدلة غير كافية",
+    "abstain": true,
+    "confidence": "low",
+    "max_similarity": 0.7004,
+    "invented": [],
+    "unsupported": [],
+    "disputed": [],
+    "possible_conflicts": [
+      1
+    ],
+    "sources": {},
+    "filtered": true
+  },
+  {
+    "case": "invented_name",
+    "passed": true,
+    "post": "الأدلة غير كافية",
+    "abstain": true,
+    "confidence": "low",
+    "max_similarity": 0.68,
+    "invented": [],
+    "unsupported": [
+      "محمد صلاح"
+    ],
+    "disputed": [],
+    "possible_conflicts": [],
+    "sources": {
+      "محمد صلاح": []
+    },
+    "filtered": true
+  },
+  {
+    "case": "supported",
+    "passed": true,
+    "post": "زيادة أجرة المترو بنسبة 30%",
+    "abstain": false,
+    "confidence": "high",
+    "max_similarity": 0.9825,
+    "invented": [],
+    "unsupported": [],
+    "disputed": [],
+    "possible_conflicts": [],
+    "sources": {
+      "30%": [
+        1,
+        2
+      ]
+    },
+    "filtered": false
+  }
+]
