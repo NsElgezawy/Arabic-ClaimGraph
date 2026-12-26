@@ -106,3 +106,6 @@
 !/reports/system_evaluation/variability.csv
 !/reports/system_evaluation/summary.csv
 !/reports/system_evaluation/overview.png
+
+# Bilingual GUI + ngrok notebook.
+!/notebooks/claimgraph_gui_ngrok.ipynb
