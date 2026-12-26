@@ -1,0 +1,6 @@
+,expected_positive,expected_positive,expected_neutral,expected_neutral,expected_negative,expected_negative,measured_positive,measured_positive,measured_neutral,measured_neutral,measured_negative,measured_negative
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+pair,,,,,,,,,,,,
+0,3.568,0.0,-0.717,0.0,-2.8510000000000004,0.0,-0.7403333333333322,24.654034970635806,-3.703666666666667,7.5629838247436,4.4446666666666665,31.68162220173287
+1,9.065,0.0,0.503,0.0,-9.567,0.0,4.814666666666667,8.339247288174954,-0.37033333333333357,16.6790719266191,-4.444333333333333,25.018319214794055
+2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

@@ -94,3 +94,15 @@
 !/reports/a3_a2_a4_demo/a3_reverse.json
 !/reports/a3_a2_a4_demo/a2_cycle.json
 !/reports/a3_a2_a4_demo/a4_paired.json
+
+# System evaluation: notebook and validation summary results.
+!/notebooks/system_evaluation.ipynb
+!/reports/system_evaluation/
+/reports/system_evaluation/*
+!/reports/system_evaluation/manifest.json
+!/reports/system_evaluation/a3_injections.csv
+!/reports/system_evaluation/cycles.csv
+!/reports/system_evaluation/drafts.csv
+!/reports/system_evaluation/variability.csv
+!/reports/system_evaluation/summary.csv
+!/reports/system_evaluation/overview.png
