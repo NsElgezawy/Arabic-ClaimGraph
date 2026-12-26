@@ -85,3 +85,12 @@
 !/reports/M3/nile_v2_full/figures/
 /reports/M3/nile_v2_full/figures/*
 !/reports/M3/nile_v2_full/figures/comparison.png
+
+# A3/A2/A4 evidence, cycle and paired-draft demo: notebook and demo results.
+!/notebooks/claimgraph_a3_a2_a4.ipynb
+!/reports/a3_a2_a4_demo/
+!/reports/a3_a2_a4_demo/*
+!/reports/a3_a2_a4_demo/a3_probes.json
+!/reports/a3_a2_a4_demo/a3_reverse.json
+!/reports/a3_a2_a4_demo/a2_cycle.json
+!/reports/a3_a2_a4_demo/a4_paired.json
