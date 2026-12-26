@@ -61,3 +61,27 @@
 
 # M3 controlled comment generation notebook.
 !/notebooks/controlled_comment_generation.ipynb
+
+# M3 V2 generation optimization: notebook, module, selection and reports.
+!/notebooks/m3_generation_optimization.ipynb
+!/src/comment_generation_v2_nile_v2_full.py
+!/src/comment_generation_v2_nile_v2_full.json
+!/models/M3/
+/models/M3/*
+!/models/M3/nile_v2_full/
+/models/M3/nile_v2_full/*
+!/models/M3/nile_v2_full/selection.json
+!/reports/M3/
+/reports/M3/*
+!/reports/M3/nile_v2_full/
+/reports/M3/nile_v2_full/*
+!/reports/M3/nile_v2_full/validation.csv
+!/reports/M3/nile_v2_full/validation_V1_prompt_only.csv
+!/reports/M3/nile_v2_full/validation_V1_lora_25.csv
+!/reports/M3/nile_v2_full/validation_V1_lora_50.csv
+!/reports/M3/nile_v2_full/validation_V1_lora_100.csv
+!/reports/M3/nile_v2_full/validation_V2_prompt_only.csv
+!/reports/M3/nile_v2_full/validation_V2_lora_100.csv
+!/reports/M3/nile_v2_full/figures/
+/reports/M3/nile_v2_full/figures/*
+!/reports/M3/nile_v2_full/figures/comparison.png

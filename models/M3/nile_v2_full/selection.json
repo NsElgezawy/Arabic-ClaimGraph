@@ -1,0 +1,18 @@
+{
+  "adapter": "lora_100",
+  "base": "UBC-NLP/NileChat-3B",
+  "batch": 4,
+  "blocked": "be21559e8b2cf5b5c59d035072008366ec7b84c78c4afaa0b36734edd3e6e422",
+  "engine": "4a62079227a37cafaec341852da786b03bdc01198599f5fb15fdb48413f53a9d",
+  "inputs": "4bdbdca265aeb7ab1cf0b97e0b79a1d7a348551e7ede0c127690865ee79f2b72",
+  "reviewed": false,
+  "revision": "af10fe47f6fb389097fba9904c9892ba65a5854b",
+  "sa": "CAMeL-Lab/bert-base-arabic-camelbert-da-sentiment",
+  "seed": 42,
+  "selected": "prompt_only",
+  "semantic": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "semantic_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "sentiment_revision": "b0df630d23e5aa5f8a326017605337f6d0863ecd",
+  "source": "nile_v1_full",
+  "weights": "bbc92abcbfdfe0d15557a9ef250a54b517d4d4dd127396ee34b9cb1488688153"
+}
