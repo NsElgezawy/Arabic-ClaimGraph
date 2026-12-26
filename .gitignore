@@ -58,3 +58,6 @@
 !/reports/M1/figures/target_distribution.png
 !/reports/M1/figures/model_comparison.png
 !/reports/M1/figures/learning_curves.png
+
+# M3 controlled comment generation notebook.
+!/notebooks/controlled_comment_generation.ipynb
